@@ -1,0 +1,148 @@
+body{
+ background: linear-gradient(180deg,white,pink,lightblue);
+}
+
+
+
+
+.title {
+    text-align: center;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 50px;
+    font-weight: 300px;
+}
+
+.tie {
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-size: medium;
+}
+
+.get{
+     background-color: blue;
+    padding: 15px;
+    border-radius: 30px;
+    color: white;
+    border: none;
+    display: flex;
+    align-items: center;
+    width: 100px;
+    justify-self: center;
+}
+
+.icon{
+    display: none;
+}
+
+.get:hover {
+    background-color: blue;
+    color: white;
+    width: 100px;
+}
+
+.get:hover .icon {
+    display: block;
+}
+
+.wix{
+    writing-mode: vertical-lr;
+    bottom: 20px;
+    text-align: center;
+    padding: 5px;
+    position: fixed;
+    background-color: white;
+    color: black;
+    height: 150px;
+    width: 40px;
+}
+.text{
+    text-align: center;
+    font-size: small;
+    font-family: "Inter", sans-serif;
+}
+.flex{
+    display: flex;
+    overflow-x: scroll;
+    width: 100%;
+    scrollbar-width: none;
+}
+.wii{
+    font-weight: bold;
+}
+.dave{
+    font-family: "Inter", sans-serif;
+    font-size: 30px;
+    padding-left: 70px;
+}
+
+
+.clor{
+    background:linear-gradient(180deg,pink,lightblue) ;
+    padding: 20px;
+}
+.fflo{
+  font-size: 50px; 
+  color: white; 
+  font-family: "Inter", sans-serif;
+}
+.gee{
+     background-color: black;
+    padding: 15px;
+    border-radius: 30px;
+    color: white;
+    border: none;
+     display: flex;
+    align-items: center;
+    width: 100px;
+    justify-self: center;
+ font-family: "Inter", sans-serif;
+ font-weight: bolder;
+ text-align: center;
+ margin: 20px;
+}
+.flow{
+    display: flex;
+    justify-content:space-between ;
+}
+.gee:hover{
+ background-color: black;
+    color: white;
+    width: 100px;
+    text-align: center;
+}
+.iconic{
+     display: none;
+}
+
+.gee:hover .iconic {
+    display: block;
+}
+.hay{
+    font-family: "Inter", sans-serif;
+  
+}
+area{
+   justify-self: center; 
+}
+
+.moth{
+    display: flex;
+    justify-content:space-around;
+}
+.moth1{
+     font-family: "Inter", sans-serif;
+        font-size: 30px;
+}
+.moth2{
+   font-family: "Inter", sans-serif;
+   font-size: medium; 
+}
+
+.flexx{
+  display: flex;
+  justify-self:start;
+}
+
+.sas{
+    font-family: "Inter", sans-serif
+}
